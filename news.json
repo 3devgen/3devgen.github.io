@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "updated": "2026-12-16",
+  "items": [
+    {
+      "id": "2026-12-welcome",
+      "date": "2026-12-16",
+      "kind": "news",
+      "title": {
+        "ru": "Добро пожаловать в 3DevGen Viewer",
+        "en": "Welcome to 3DevGen Viewer"
+      },
+      "text": {
+        "ru": "Первая версия: просмотр сеток, облаков точек и CAD-моделей на телефоне. Пишите идеи через «Связь».",
+        "en": "First release: view meshes, point clouds and CAD models on your phone. Send ideas via Contact."
+      }
+    }
+  ],
+  "app": {
+    "store": {
+      "latest": "0.3",
+      "url": ""
+    },
+    "pro": {
+      "latest": "0.3",
+      "url": ""
+    }
+  }
+}
