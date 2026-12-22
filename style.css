@@ -15,5 +15,8 @@ hr{border:0;border-top:1px solid var(--line)}
 .todo{background:var(--todo);border-radius:3px;padding:0 .15em}
 footer{border-top:1px solid var(--line);padding-top:1rem;padding-bottom:2.5rem;font-size:.9rem;color:var(--dim)}
 footer p{margin:.3rem 0}
+.rka{display:block;width:max-content;margin:1rem 0}
+.rk{display:block;height:1.6rem;width:auto}
+@media(prefers-color-scheme:dark){.rk{filter:invert(1)}}
 
 table{border-collapse:collapse;width:100%}th,td{border:1px solid #8886;padding:6px 8px;text-align:left;vertical-align:top}
