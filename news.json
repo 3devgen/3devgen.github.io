@@ -67,8 +67,8 @@
         "en": "Model size and volume"
       },
       "text": {
-        "ru": "В 3DevGen Viewer можно посмотреть габариты модели, площадь поверхности и объём.\n\nЭто удобно перед 3D-печатью: сразу видно, поместится ли деталь на стол принтера.\n\nОткройте модель, нажмите три точки и выберите «Сведения о модели».",
-        "en": "3DevGen Viewer shows the overall size, surface area and volume of a model.\n\nIt is handy before 3D printing: you can see at once whether the part fits the printer bed.\n\nOpen a model, tap the three dots and choose “Model info”."
+        "ru": "В 3DevGen Viewer можно посмотреть габариты модели, площадь поверхности и объём.\n\nЭто удобно перед 3D-печатью: сразу видно, поместится ли деталь на стол принтера.\n\nОткройте модель, нажмите на шестерёнку и выберите «Сведения о модели».",
+        "en": "3DevGen Viewer shows the overall size, surface area and volume of a model.\n\nIt is handy before 3D printing: you can see at once whether the part fits the printer bed.\n\nOpen a model, tap the gear and choose “Model info”."
       },
       "image": "news/sizes-2026-12.jpg"
     }
