@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "2026-12-drawings",
+      "date": "2026-12-26",
+      "kind": "update",
+      "title": {
+        "ru": "Чертежи DXF и SVG",
+        "en": "DXF and SVG drawings"
+      },
+      "text": {
+        "ru": "Привет! Теперь 3DevGen Viewer открывает не только 3D-модели, но и плоские чертежи: DXF и SVG.\n\nПрислали файл под лазер или фрезер — его можно открыть прямо в телефоне, посмотреть размеры, включить и отключить видимость слоёв, а также поменять цвета линий.\n\nТакже добавлена экспериментальная функция склеивания точек. Можно обвести кластер точек и слить их в одну.\n\nРабота с DXF и SVG доступна в варианте «Продвинутый».\n\nЕсли какой-то файл не открылся или починился не так, напишите мне через вкладку «Связь», так я быстрее найду ошибку.",
+        "en": "Hi! 3DevGen Viewer now opens not only 3D models but flat drawings too: DXF and SVG.\n\nGot a file for a laser or a router? You can open it right on your phone, check the sizes, turn the visibility of layers on and off, and change line colours.\n\nThere is also a new experimental feature for joining points. You can outline a cluster of points and merge them into one.\n\nWorking with DXF and SVG is available in the «Advanced» option.\n\nIf a file didn't open or was repaired wrongly, write to me via the Contact tab: it helps me find the error faster."
+      },
+      "image": "news/drawings-2026-12.jpg"
+    },
     {
       "id": "2026-12-welcome",
       "date": "2026-12-19",
