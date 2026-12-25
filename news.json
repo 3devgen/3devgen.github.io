@@ -17,18 +17,60 @@
       "image": "news/drawings-2026-12.jpg"
     },
     {
-      "id": "2026-12-welcome",
-      "date": "2026-12-19",
-      "kind": "news",
+      "id": "2026-12-formats",
+      "date": "2026-12-25",
+      "kind": "update",
       "title": {
-        "ru": "Спасибо, что выбрали нашу программу!",
-        "en": "Thank you for choosing our app!"
+        "ru": "Новые форматы: 3MF, FBX и IGES",
+        "en": "New formats: 3MF, FBX and IGES"
       },
       "text": {
-        "ru": "Привет! 3DevGen Viewer — инструмент для просмотра 3D-моделей прямо на телефоне. Уже на старте приложение открывает STL, OBJ, PLY и STEP.\n\nМодели можно запускать напрямую из рабочих чатов и сразу из архивов ZIP, RAR, 7z и TAR без предварительной распаковки: всё откроется само, быстро и удобно.\n\nЯ независимый разработчик и сам занимаюсь 3D-моделированием в CAD-системах: работаю с облаками точек и реверс-инжинирингом. Делаю приложение так, как удобно и практично мне самому. Я не профессиональный дизайнер, а практикующий инженер, поэтому в первую очередь ставлю на скорость и понятность интерфейса.\n\nПроект только в начале пути, и мне очень пригодится ваша помощь — найти ошибки и подсказать полезные идеи. Для этого справа на главном экране есть вкладка «Связь».\n\nПо мере развития приложения порядок инструментов и их набор могут меняться. Новые функции будем пробовать вместе: они могут появляться в раннем доступе, и о них я расскажу здесь, в ленте новостей.\n\nБазовая версия бесплатная: сетки и облака точек до 30 МБ, CAD-модели до 15 МБ, внизу экрана — рекламный баннер. Вариант «Без рекламы» убирает баннер, а «Продвинутый» убирает баннер и снимает предел размера файла в приложении. Подробнее — в разделе «Возможности».\n\nОстались вопросы? Пишите через вкладку «Связь» или на почту из раздела «Контакты» на сайте.",
-        "en": "Hi! 3DevGen Viewer is a tool for viewing 3D models right on your phone. From the start the app opens STL, OBJ, PLY and STEP files.\n\nYou can launch models straight from work chats and directly from ZIP, RAR, 7z and TAR archives with no unpacking first: everything opens by itself, quickly and conveniently.\n\nI am an independent developer working with 3D modelling in CAD systems, point clouds and reverse engineering. I build the app the way I find convenient and practical. I am not a professional designer but a practising engineer, so speed and a clear interface come first.\n\nThe project is only at the beginning and your help is very welcome: finding bugs and suggesting useful ideas. Use the Contact tab on the right of the home screen.\n\nAs the app develops, the order and set of tools may change. We can try new features together: they may appear in early access, and I will tell you about them here, in the news feed.\n\nThe basic version is free: meshes and point clouds up to 30 MB, CAD models up to 15 MB, with an ad banner at the bottom of the screen. The «No ads» option removes the banner, and «Advanced» removes the banner and lifts the app's file size limit. See the «Features» section for details.\n\nQuestions? Write via the Contact tab or to the e-mail in the Contacts section of the website."
+        "ru": "Теперь 3DevGen Viewer открывает ещё три формата: 3MF, FBX и IGES.\n\n3MF часто встречается в 3D-печати, FBX — в 3D-графике, а в IGES обычно передают детали из инженерных программ.\n\nЭти форматы доступны в варианте «Продвинутый». STL, OBJ, PLY и STEP открываются бесплатно, как и раньше.\n\nЕсли какой-то файл не открылся, напишите мне через вкладку «Связь», так я быстрее найду ошибку.",
+        "en": "3DevGen Viewer now opens three more formats: 3MF, FBX and IGES.\n\n3MF is common in 3D printing, FBX in 3D graphics, and IGES is often used to pass parts between engineering programs.\n\nThese formats are available in the «Advanced» option. STL, OBJ, PLY and STEP still open for free.\n\nIf a file didn't open, write to me via the Contact tab: it helps me find the error faster."
       },
-      "image": "news/welcome-2026-12.jpg"
+      "image": "news/formats-2026-12.jpg"
+    },
+    {
+      "id": "2026-12-files",
+      "date": "2026-12-24",
+      "kind": "news",
+      "title": {
+        "ru": "Ваши файлы остаются у вас",
+        "en": "Your files stay with you"
+      },
+      "text": {
+        "ru": "Модели открываются прямо на телефоне. Программа никуда их не отправляет.\n\nКогда вы открываете файл, программа сохраняет у себя его копию. Она появится в «Файлах» и откроется, даже если исходный файл перенесли или удалили.\n\nИсходный файл на телефоне программа не меняет.",
+        "en": "Models are opened right on your phone. The app does not send them anywhere.\n\nWhen you open a file, the app keeps its own copy. You will find it in “Files”, and it opens even if the original has been moved or deleted.\n\nThe app does not change the original file on your phone."
+      },
+      "image": "news/files-2026-12.jpg"
+    },
+    {
+      "id": "2026-12-speed",
+      "date": "2026-12-23",
+      "kind": "update",
+      "title": {
+        "ru": "Файлы открываются быстрее",
+        "en": "Files open faster"
+      },
+      "text": {
+        "ru": "Я ускорил открытие файлов: сеток, облаков точек и CAD-моделей. Теперь программа использует все ядра процессора телефона.\n\nЗаметнее всего это на больших файлах. Сколько займёт открытие, зависит от самого файла и от мощности телефона.\n\nЕсли какая-то модель открывается слишком долго, напишите мне через вкладку «Связь».",
+        "en": "I have made files open faster: meshes, point clouds and CAD models. The app now uses all the processor cores of your phone.\n\nYou will notice it most on large files. How long it takes depends on the file and on how powerful your phone is.\n\nIf a model takes too long to open, write to me via the Contact tab."
+      },
+      "image": "news/speed-2026-12.jpg"
+    },
+    {
+      "id": "2026-12-sizes",
+      "date": "2026-12-14",
+      "kind": "news",
+      "title": {
+        "ru": "Размеры и объём модели",
+        "en": "Model size and volume"
+      },
+      "text": {
+        "ru": "В 3DevGen Viewer можно посмотреть габариты модели, площадь поверхности и объём.\n\nЭто удобно перед 3D-печатью: сразу видно, поместится ли деталь на стол принтера.\n\nОткройте модель, нажмите три точки и выберите «Сведения о модели».",
+        "en": "3DevGen Viewer shows the overall size, surface area and volume of a model.\n\nIt is handy before 3D printing: you can see at once whether the part fits the printer bed.\n\nOpen a model, tap the three dots and choose “Model info”."
+      },
+      "image": "news/sizes-2026-12.jpg"
     }
   ],
   "app": {
